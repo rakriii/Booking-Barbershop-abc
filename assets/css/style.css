@@ -1,0 +1,116 @@
+/* Tema klasik untuk barbershop */
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: #f8f5f0;
+    color: #333;
+  }
+  
+  .navbar {
+    background-color: #2c2c2c;
+  }
+  
+  .navbar .nav-link,
+  .navbar-brand {
+    color: #f8f5f0 !important;
+    font-weight: bold;
+  }
+  
+  .hero-section {
+    position: relative;
+    background: url('../images/banner.jpeg') center/cover no-repeat;
+    height: 90vh;
+  }
+  
+  .hero-section .overlay {
+    background: rgba(0, 0, 0, 0.6);
+    height: 100%;
+    width: 100%;
+  }
+  
+  .section-title {
+    font-family: 'Georgia', serif;
+    font-weight: bold;
+    color: #2c2c2c;
+    border-bottom: 3px solid #a67c52;
+    display: inline-block;
+    padding-bottom: 5px;
+  }
+  
+  .layanan-card {
+    border-radius: 15px; /* biar tidak kotak banget */
+    background: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .layanan-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  }
+  
+  .layanan-card .card-title {
+    font-weight: bold;
+    color: #333;
+  }
+  
+/* Navbar Custom */
+.navbar-nav .nav-link {
+  color: #ddd !important;
+  transition: all 0.3s ease-in-out;
+  position: relative;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #fff !important;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background-color: #fff;
+  left: 0;
+  bottom: 0;
+  transition: width 0.3s ease-in-out;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+/* Tombol login */
+.btn-outline-light {
+  border-width: 2px;
+  transition: all 0.3s;
+}
+
+.btn-outline-light:hover {
+  background-color: #fff;
+  color: #000 !important;
+}
+
+/* Modal login */
+.modal-content {
+  border-radius: 1rem;
+}
+
+.modal-header {
+  background: #1c1c1c;
+  color: #fff;
+}
+
+/* Sticky footer */
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+main {
+  flex: 1;
+}
+
